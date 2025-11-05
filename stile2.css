@@ -1,0 +1,98 @@
+ody {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: hsl(59, 43%, 72%);
+}
+
+#header {
+    background: #1000f6;
+    color: #b16464;
+    text-align: center;
+    padding: 24px 0 12px 0;
+    font-size: 1.6em;
+    font-weight: bold;
+}
+
+#menu {
+    background: #c1f8b6;
+    text-align: center;
+    padding: 8px 0;
+}
+#menu a {
+    color: #60aec2;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+    font-size: 1em;
+    transition: color 0.2s;
+}
+#menu a:hover {
+    color: #643535;
+}
+
+#about {
+    background: #00027f;
+    text-align: center;
+    padding: 32px 16px 24px 16px;
+    font-size: 1.1em;
+}
+#about h2 {
+    margin-top: 0;
+    font-size: 1.4em;
+    font-weight: bold;
+}
+#about p {
+    margin: 0;
+    font-size: 1em;
+    color: #222;
+}
+
+#intereses {
+    background: #e1bb3b;
+    padding: 32px 24px 24px 24px;
+}
+#intereses h2 {
+    margin-top: 0;
+    font-size: 1.3em;
+    font-weight: bold;
+}
+#intereses ul {
+    margin: 0;
+    padding-left: 24px;
+    font-size: 1em;
+    color: #0e0d0c;
+}
+
+#galeria {
+    background: #c86fe0;
+    text-align: center;
+    padding: 32px 0 24px 0;
+}
+#galeria h2 {
+    margin-top: 0;
+    font-size: 1.3em;
+    font-weight: bold;
+}
+#galeria img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    margin: 0 10px;
+    border-radius: 8px;
+    border: 2px solid #c86ad2;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+#galeria img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 4px 16px rgba(0,0,0,0.18);
+}
+
+#footer {
+    background: #bcdc86;
+    color: #e67777;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 0.95em;
+    letter-spacing: 0.5px;
+}
